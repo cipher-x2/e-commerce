@@ -1,0 +1,13 @@
+p{
+  background-color: red;
+  color: purple;
+}
+a{
+  /* color-scheme: ; */
+  color: black;
+  font-size: 40px;
+  text-decoration: none;
+}
+a:hover{
+  color: red;
+}
